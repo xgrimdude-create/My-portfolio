@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills - Himig De Guzman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+    <link rel="stylesheet" href="styles.css" />
+  <script src="Script.js" defer></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#" class="brand-title">Skills</a>
+      <ul class="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="About me.html">About me</a></li>
+        <li><a href="Projects.html" >Projects</a></li>
+        <li><a href="Skills.html" class="active">Skills</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Full-width decorative yellow/gold line graphic -->
+    <div class="header-divider-wrap" aria-hidden="true">
+      <svg
+        class="header-divider-svg"
+        viewBox="0 0 1440 30"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <!-- Top line: horizontal on left, angles up around ~55% (x=760->805), continues to right -->
+        <polyline
+          points="0,19 760,19 805,4 1440,4"
+          fill="none"
+          stroke="#e8be38"
+          stroke-width="2"
+        />
+        <!-- Middle line: parallel on left, angles up at ~55%, continues to right -->
+        <polyline
+          points="0,26 768,26 813,12 1440,12"
+          fill="none"
+          stroke="#e8be38"
+          stroke-width="2"
+        />
+        <!-- Third line: starts on the right section -->
+        <line
+          x1="808"
+          y1="20"
+          x2="1440"
+          y2="20"
+          stroke="#e8be38"
+          stroke-width="2"
+        />
+      </svg>
+    </div>
+  </header>
+
+   
+
+  
+  <main class="content-page">
+    <header class="page-intro">
+      <p class="page-eyebrow">What I bring</p>
+      <h1 class="page-heading">Skills</h1>
+      <p>Tools and strengths I’m growing through study and practice.</p>
+    </header>
+
+    <div class="skills-layout">
+      <section class="skill-panel technical-panel" aria-labelledby="technical-heading">
+        <p class="page-eyebrow">01 / Technical</p>
+        <h2 id="technical-heading">Technical skills</h2>
+
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skill-tags">
+            <li>Java</li><li>HTML</li><li>CSS</li><li>C#</li><li>Python</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Databases</h3>
+          <ul class="skill-tags">
+            <li>MySQL</li><li>XAMPP</li><li>phpMyAdmin</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul class="skill-tags">
+            <li>Visual Studio Code</li><li>Eclipse</li><li>GitHub</li><li>Oracle</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="skill-panel soft-panel" aria-labelledby="soft-heading">
+        <p class="page-eyebrow">02 / Personal</p>
+        <h2 id="soft-heading">Soft skills</h2>
+        <ul class="soft-skill-list">
+          <li>Programming enthusiast</li>
+          <li>Quick learner</li>
+          <li>Logical problem solver</li>
+          <li>Collaborative worker</li>
+          <li>Critical thinker</li>
+          <li>Attention to detail</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Scroll to top" title="Scroll to top" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
+</body>
+</html>
